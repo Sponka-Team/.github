@@ -1,6 +1,7 @@
 <div align="center">
 
 <img src="banner.png" height="96" alt="sponka banner"/>
+
 ### Your notebook, infinite canvas, e-reader and sketchbook in one thinking space.
 
 </div>
